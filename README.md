@@ -132,7 +132,7 @@ These patches change firmware only. They do not add a 40–44 MHz filter or LF f
 
 ## Go back
 
-Flash the original `fmcu0302.hex` again. The patch is removed.
+Flash the original `fmcu0302.hex` again. The patches are removed.
 
 ## Good to know
 
