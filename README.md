@@ -2,11 +2,22 @@ A stock KX3 tunes 0.31–32 MHz and 44–54 MHz. It snaps past the 32–44 MHz g
 blocks TX outside the ham-band limits. These firmware patches open the gap and
 the TX gate.
 
-8 m (40–44 MHz) is not a supported KX3 band. See **Hardware limits** before you
-key.
+Note that 8 m (40–44 MHz) and LF is not 
+supported KX3 bands. 
+See **Hardware limits** before you proceed.
 
 The files are checked byte by byte and by disassembly (MCU 3.02, `fmcu0302.hex`),
 but **not flashed and not tested on a KX3**.
+
+The 11m `BND_END` patch was tested on a KX2
+with good results, so it *should* be safe on
+the KX3 as well since it works the same way.
+The same goes for the "MARS" mod, as it 
+removes only the `BND_END` flag.
+Opening up the 8m patch is more experimental,
+the same goes for the sub 160m patch. I would
+steer away from it, but still included for
+those who wish to try 
 
 This is an unofficial user patch. Elecraft does not support it.
 
@@ -117,7 +128,7 @@ These patches change firmware only. They do not add a 40–44 MHz filter or LF f
   external wattmeter/SWR meter. The internal power and SWR readings may be
   wrong. The internal ATU (KXAT3) is rated 6 m and up only.
   It can be assumed that the ATU cannot handle LF frequencies.
-- **All-band image:** it opens TX outside every supported band and filter
+- This can open TX outside every supported band and filter
   range. It is an experimental test image, not a safe general-purpose mod, although
   Elecraft offers a MARS mod covering these frequencies.
 
