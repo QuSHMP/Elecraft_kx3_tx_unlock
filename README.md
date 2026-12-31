@@ -79,7 +79,7 @@ stock   :10C7B00021E32B50100B06E12E50800B03E02B5190
 patched :10C7B00021E32B50100B06D02E50800B03E02B51A1
 ```
 
-This changes a `bnz` to `bra`. Every frequency that reaches `0x00C7B2` is then
+This changes a `bnz` to `bra`. Every frequency that reaches `0x00C7B2` `bnd_end` is then
 allowed. 
 
 Everything else in the file stays the same. Settings, memories, calibration and
