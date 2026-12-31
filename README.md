@@ -2,8 +2,8 @@ A stock KX3 tunes 0.31–32 MHz and 44–54 MHz. It snaps past the 32–44 MHz g
 blocks TX outside the ham-band limits. These firmware patches open the gap and
 the TX gate.
 
-Note that 8 m (40–44 MHz) and LF is not 
-supported KX3 bands. 
+Note that 8 m (including 32–44 MHz) 
+and LF is not supported KX3 bands. 
 See **Hardware limits** before you proceed.
 
 The files are checked byte by byte and by disassembly (MCU 3.02, `fmcu0302.hex`),
@@ -15,7 +15,7 @@ the KX3 as well since it works the same way.
 The same goes for the "MARS" mod, as it 
 removes only the `BND_END` flag.
 Opening up the 8m patch is more experimental,
-the same goes for the sub 160m patch. I would
+the same goes for the sub 160m (472 KHz) patch. I would
 steer away from it, but still included for
 those who wish to try 
 
@@ -27,7 +27,7 @@ Open the official `fmcu0302.hex` in a text editor. Each line below is one row.
 Replace the stock row with the patched row. The last two hex digits are a
 checksum, so they change too.
 
-### 8 m (40–44 MHz) — 3 rows
+### 8 m (32–44 MHz) — 3 rows
 
 **Row 1 — VFO A gap snap** — line 1527, `0x005F53`, `E2` → `D0`
 
@@ -43,7 +43,7 @@ stock   :105FC0000EE2260EC95D02E2200E01D02C0EC96F32
 patched :105FC0000ED0260EC95D02E2200E01D02C0EC96F44
 ```
 
-**Row 3 — TX gate for 8 m** — line 3198, `0x00C7C0`, `0A` → `09`
+**Row 3 — TX gate for 32-44 MHz** — line 3198, `0x00C7C0`, `0A` → `09`
 
 ```
 stock   :10C7C0000A0802E2F36A1BD0630EE66E020EE66E02
@@ -102,10 +102,9 @@ filters are not touched.
 
 - Rows 1 and 2 remove the 32–44 MHz tuning gap for VFO A and VFO B.
 - Row 3 opens the band 10 TX gate. Band 10 covers 38–56 MHz (40–44 MHz is
-  inside it). 44–54 MHz was already allowed. Because the gate uses the band
-  index, 38–40 MHz opens too.
+  inside it).
 - Row 4 opens 25.000–27.999 MHz.
-- Rows 5–6  open the low-frequency rejects (Not recommended)
+- Rows 5–6  open the low-frequency rejects 0.31-1.699 MHz (Not recommended)
 - Row 7 the general band-limit "MARS" check.
   
 
