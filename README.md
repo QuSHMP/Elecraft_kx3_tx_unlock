@@ -118,15 +118,15 @@ These patches change firmware only. They do not add a 40–44 MHz filter or LF f
   BPF6: about −7.3 dB at 40 MHz, −6.1 dB at 41, −4.8 dB at 42, −3.6 dB at 43,
   −2.4 dB at 44. Expect less PA drive and less output than on a ham band.
   0.310–1.999 MHz is not documented. No information wether it relies on 160M BPF
-  or 160M LPF
+  or 160M LPF. It's up to the experimenter to try.
 - **Harmonics:** LPF6 is designed for 50–54 MHz. An ideal calculation gives
   only about 12 dB rejection of the 2nd harmonic at 80 MHz and about 20 dB at
   88 MHz. Use an external 40–44 MHz low-pass filter, and ideally a 40–44 MHz
   band-pass filter, at the antenna jack. Do not rely on the KX3 6 m LPF alone.
   0.310–1.999 MHz is not documented. Use at your own risk, and use a suitable LPF.
-- **ATU and metering:** there are no 8 m entries. Use `ATU MD = BYP` and an
-  external wattmeter/SWR meter. The internal power and SWR readings may be
-  wrong. The internal ATU (KXAT3) is rated 6 m and up only.
+- **ATU and metering:**
+-  Use `ATU MD = BYP` and an external wattmeter/SWR meter. The internal power and SWR readings may be wrong.
+-  The internal ATU (KXAT3) is rated 6 m and up only.
   It can be assumed that the ATU cannot handle LF frequencies.
 - This can open TX outside every supported band and filter
   range. It is an experimental test image, not a safe general-purpose mod, although
