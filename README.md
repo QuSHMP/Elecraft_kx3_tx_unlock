@@ -80,7 +80,7 @@ patched :10C7B00021E32B50100B06D02E50800B03E02B51A1
 ```
 
 This changes a `bnz` to `bra`. Every frequency that reaches `0x00C7B2` is then
-allowed. The all-band image uses rows 1–7 (8 bytes).
+allowed. 
 
 Everything else in the file stays the same. Settings, memories, calibration and
 filters are not touched.
@@ -92,14 +92,14 @@ filters are not touched.
 - Rows 1 and 2 remove the 32–44 MHz tuning gap for VFO A and VFO B.
 - Row 3 opens the band 10 TX gate. Band 10 covers 38–56 MHz (40–44 MHz is
   inside it). 44–54 MHz was already allowed. Because the gate uses the band
-  index, 38–40 MHz opens too. Do not transmit there.
+  index, 38–40 MHz opens too.
 - Row 4 opens 25.000–27.999 MHz.
 - Rows 5–6  open the low-frequency rejects and 7 the general band-limit check.
   
 
 ## Hardware limits (read before flashing)
 
-These patches change firmware only. They do not add a 40–44 MHz filter.
+These patches change firmware only. They do not add a 40–44 MHz filter or LF filter.
 
 - **Filter path:** 40–44 MHz maps to band 10. TX goes through the 6 m BPF
   (before the PA) and the 6 m LPF (after the PA). Ideal 50 ohm calculation for
@@ -118,7 +118,7 @@ These patches change firmware only. They do not add a 40–44 MHz filter.
   It can be assumed that the ATU cannot handle LF frequencies.
 - **All-band image:** it opens TX outside every supported band and filter
   range. It is an experimental test image, not a safe general-purpose mod, although
-  Elecraft offers a MARS mod. 
+  Elecraft offers a MARS mod covering these frequencies.
 
 
 ## Steps
