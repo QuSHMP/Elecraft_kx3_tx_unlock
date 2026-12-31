@@ -72,7 +72,7 @@ patched :10C76000DF0404E1460E2BECCAF00000DF5018088D
 
 Rows 5 and 6 make two reject branches `nop` (`00 00`).
 
-**Row 7 — all band limits** — line 3197, `0x00C7B7`, `E1` → `D0`
+**Row 7 — all band limits "MARS"** — line 3197, `0x00C7B7`, `E1` → `D0`
 
 ```
 stock   :10C7B00021E32B50100B06E12E50800B03E02B5190
