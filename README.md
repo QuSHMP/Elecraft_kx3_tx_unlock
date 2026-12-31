@@ -94,7 +94,8 @@ filters are not touched.
   inside it). 44–54 MHz was already allowed. Because the gate uses the band
   index, 38–40 MHz opens too.
 - Row 4 opens 25.000–27.999 MHz.
-- Rows 5–6  open the low-frequency rejects and 7 the general band-limit check.
+- Rows 5–6  open the low-frequency rejects (Not recommended)
+- Row 7 the general band-limit "MARS" check.
   
 
 ## Hardware limits (read before flashing)
