@@ -63,7 +63,7 @@ stock   :10C7700006E21C0EDF5C03E29651010B23E1E5BDEE
 patched :10C7700006E21C0EDF5C03E29651010B23D0E5BDFF
 ```
 
-This changes `bnz` to `bra` so 25–27 MHz always reaches the allow path.
+This changes `bnz` to `bra` so 25–27 MHz always reaches the allow path and not `BND_END`.
 
 ### All-band open TX — add 3 more rows
 
