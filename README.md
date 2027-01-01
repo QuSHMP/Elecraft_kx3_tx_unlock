@@ -124,12 +124,13 @@ These patches change firmware only. They do not add a 40–44 MHz filter or LF f
   band-pass filter, at the antenna jack. Do not rely on the KX3 6 m LPF alone.
   0.310–1.999 MHz is not documented. Use at your own risk, and use a suitable LPF.
 - **ATU and metering:**
--  Use `ATU MD = BYP` and an external wattmeter/SWR meter. The internal power and SWR readings may be wrong.
--  The internal ATU (KXAT3) is rated 6 m and up only.
+-  Use `ATU MD = BYP` and an external wattmeter/SWR meter first. The internal power and SWR readings may be wrong.
+-  The internal ATU (KXAT3) is undocumented on
+-  how it handles impedance matches on opened frequencies.
   It can be assumed that the ATU cannot handle LF frequencies.
 - This can open TX outside every supported band and filter
-  range. It is an experimental test image, not a safe general-purpose mod, although
-  Elecraft offers a MARS mod covering these frequencies.
+  range. It is an experimental, not a safe general-purpose mod, although
+  Elecraft offers a MARS mod covering these frequencies. Please report back if tried.
 
 
 ## Steps
