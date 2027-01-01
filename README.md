@@ -9,11 +9,9 @@ See **Hardware limits** before you proceed.
 The files are checked byte by byte and by disassembly (MCU 3.02, `fmcu0302.hex`),
 but **not flashed and not tested on a KX3**.
 
-The 11m `BND_END` patch was tested on a KX2
+The 11m and allband "MARS" `BND_END` patch was tested on a KX2
 with good results, so it *should* be safe on
 the KX3 as well since it works the same way.
-The same goes for the "MARS" mod, as it 
-removes only the `BND_END` flag.
 Opening up the 8m patch is more experimental,
 the same goes for the sub 160m (472 KHz) patch. I would
 steer away from it, but still included for
